@@ -27,7 +27,7 @@
     "@types/mdast": "^4.0.4",
     "@types/node": "^26.6.12",
     "mdast-util-directive": "^3.2.1",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "unified": "^11.0.5",
     "vfile": "^6.0.3"
   }
